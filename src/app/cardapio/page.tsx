@@ -1,6 +1,8 @@
 import { MenuResponse } from "@/types/menu";
 import CardapioSearch from "@/components/menu/CardapioSearch";
 
+export const dynamic = "force-dynamic";
+
 async function getMenu(): Promise<MenuResponse> {
   const baseUrl =
     process.env.NEXT_PUBLIC_BASE_URL ?? "http://localhost:3000";
